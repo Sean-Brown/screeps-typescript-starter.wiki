@@ -7,5 +7,8 @@
     - towers
   - upgrade the room controller level automatically
 
+- **Medium**
+  - Specialized harvesters (harvesters dedicated to certain structure types)?
+
 - **Difficult**
   - Specialized repairers based on the number of different structures
